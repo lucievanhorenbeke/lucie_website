@@ -2595,9 +2595,13 @@ a.info-tile:hover { border-color: color-mix(in srgb, var(--brand-500) 40%, trans
   .testi-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
+@media (max-width: 1150px) {
+  .desktop-only { display: none; }
+}
+
 @media (max-width: 1023px) {
   :root { --header-h: 64px; }
-  .nav-primary, .search-trigger, .desktop-only { display: none; }
+  .nav-primary, .search-trigger { display: none; }
   .mobile-only { display: inline-flex; }
   .burger { display: flex; }
   .drawer .desktop-only { display: revert; }
