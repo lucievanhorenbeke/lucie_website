@@ -1021,6 +1021,7 @@ em.accent, .accent {
   font-size: var(--step--1);
   font-weight: 540;
   color: var(--text-soft);
+  white-space: nowrap;
   transition: color var(--dur-2) var(--ease-out), background-color var(--dur-2) var(--ease-out);
 }
 .nav-link:hover { color: var(--text); background: var(--surface-hover); }
